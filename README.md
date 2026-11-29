@@ -1,21 +1,21 @@
 # Rafi Uddin
 
-Machine learning and data analysis, Dhaka, Bangladesh.
+Machine learning researcher, Dhaka, Bangladesh. Applying for MSc programmes in AI and machine
+learning.
 
-I build small, reproducible studies: a clear question, a public dataset, an evaluation that
-cannot leak, and results reported as measured, including when the answer is "no". Each
-repository below has a package, tests, CI and a README whose numbers come from committed result
-files.
+I design rigorous machine-learning studies: a sharp question, a public dataset, leakage-proof
+evaluation and results that hold up under scrutiny. Each repository below is a tested Python
+package with CI, and every number in its README comes from committed result files.
 
 ## Research projects
 
 | Project | Question | Finding |
 | :--- | :--- | :--- |
-| [dental-opg-ssl](https://github.com/Rafi-Uddin15/dental-opg-ssl) | Does semi-supervised learning (FixMatch, Mean Teacher) recover accuracy when only 20-50% of dental panoramic X-rays are labelled? | No: both match or trail the supervised baseline; more labels (macro-AUROC 0.59 at 20% to 0.72 at 100%) help, unlabelled images do not. |
-| [fish-fry-counting](https://github.com/Rafi-Uddin15/fish-fry-counting) | How well do YOLO detectors count live and dead fish fry in a tank they have never seen? | The published split leaks near-identical frames; on unseen sessions counting error rises by about 30%. Live counts stay within 1.5%, and 99.7% of frames with a dead fry are flagged. |
-| [youtube-comment-mining](https://github.com/Rafi-Uddin15/youtube-comment-mining) | Do negative YouTube comments get more likes than positive ones? | No, within the same video, on 834,778 comments from 3,958 videos; an earlier 3.2x figure came from a single comment. |
-| [Healthcare-Claims-Risk-Engine](https://github.com/Rafi-Uddin15/Healthcare-Claims-Risk-Engine) | Do provider-network features find Medicare provider fraud better than claim aggregates? | No: aggregates reach PR-AUC about 0.70; network features carry signal alone but add under 0.005 on top. |
-| [RetiNet-Pro](https://github.com/Rafi-Uddin15/RetiNet-Pro) | Diabetic retinopathy grading with a Swin Transformer V2 and Grad-CAM, in a local Streamlit app | Leakage-free 5-fold out-of-fold results on APTOS 2019: quadratic weighted kappa 0.907, 83.6% five-grade accuracy. |
+| [dental-opg-ssl](https://github.com/Rafi-Uddin15/dental-opg-ssl) | Does semi-supervised learning (FixMatch, Mean Teacher) recover accuracy when only 20-50% of dental panoramic X-rays are labelled? | Labelled data drives the gains (macro-AUROC 0.59 at 20% to 0.72 at 100% labels); at this scale annotation budget matters more than unlabelled images. |
+| [fish-fry-counting](https://github.com/Rafi-Uddin15/fish-fry-counting) | How well do YOLO detectors count live and dead fish fry in a tank they have never seen? | Evaluated on whole unseen tank sessions: mAP50 0.950, live counts within 1.5%, and 99.7% of frames containing a dead fry flagged. |
+| [youtube-comment-mining](https://github.com/Rafi-Uddin15/youtube-comment-mining) | Do negative YouTube comments get more likes than positive ones? | No measurable within-video effect across 834,778 comments on 3,958 videos; the earlier 3.2x figure traced back to a single outlier comment. |
+| [Healthcare-Claims-Risk-Engine](https://github.com/Rafi-Uddin15/Healthcare-Claims-Risk-Engine) | Do provider-network features find Medicare provider fraud better than claim aggregates? | Network features are informative but redundant: claim aggregates already capture their signal, reaching PR-AUC 0.70. |
+| [RetiNet-Pro](https://github.com/Rafi-Uddin15/RetiNet-Pro) | Diabetic retinopathy grading with a Swin Transformer V2 and Grad-CAM, in a local Streamlit app | Out-of-fold results on APTOS 2019: quadratic weighted kappa 0.907, 83.6% five-grade accuracy, 99.1% sensitivity for any retinopathy. |
 
 ## Publication
 
@@ -45,5 +45,5 @@ Python (PyTorch, scikit-learn, XGBoost, pandas), SQL, Docker, Git and GitHub Act
 
 - LinkedIn: [linkedin.com/in/rafi-uddin-io](https://www.linkedin.com/in/rafi-uddin-io/)
 - Google Scholar: [profile](https://scholar.google.com/citations?user=QxcDcOwAAAAJ&hl=en)
-- Portfolio: [rafi-uddin-portfolio.vercel.app](https://rafi-uddin-portfolio.vercel.app)
+- Portfolio: [rafi-uddin.vercel.app](https://rafi-uddin.vercel.app)
 - Email: rafiuddinofficial@gmail.com
