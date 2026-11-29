@@ -43,5 +43,7 @@ Python (PyTorch, scikit-learn, XGBoost, pandas), SQL, Docker, Git and GitHub Act
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/rafi-uddin15](https://www.linkedin.com/in/rafi-uddin15)
+- LinkedIn: [linkedin.com/in/rafi-uddin-io](https://www.linkedin.com/in/rafi-uddin-io/)
+- Google Scholar: [profile](https://scholar.google.com/citations?user=QxcDcOwAAAAJ&hl=en)
+- Portfolio: [rafi-uddin-portfolio.vercel.app](https://rafi-uddin-portfolio.vercel.app)
 - Email: rafiuddinofficial@gmail.com
